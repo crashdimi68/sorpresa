@@ -26,20 +26,36 @@ const CONFIG = {
 // "image" e' opzionale: metti il percorso di una foto dentro
 // la cartella img/ (es. "img/day01.jpg") oppure lascia null.
 // ============================================================
+// ------------------------------------------------------------
+// ESEMPIO (giorni 1-4): cosi' puoi vedere come compilare i tuoi.
+// Cambia pure testi, foto e domande con la vostra storia vera.
+// ------------------------------------------------------------
 const DAYS = [
-  { day: 1,  title: "Giorno 1",  type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 1.", image: null },
-  { day: 2,  title: "Giorno 2",  type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 2.", image: null },
+  {
+    day: 1, title: "Giorno 1", type: "memory",
+    message: "Si parte! 24 giorni per arrivare a Natale insieme a te. Ogni giorno una pallina, ogni pallina un pezzetto di noi. Pronta?",
+    image: null,
+  },
+  {
+    day: 2, title: "Giorno 2", type: "memory",
+    message: "Ricordi la prima volta che ci siamo visti? Io sì, perfettamente. Da lì è iniziato tutto questo.",
+    image: null,
+  },
   {
     day: 3, title: "Giorno 3 - Quiz", type: "quiz",
-    message: "✏️ Facoltativo: una frase prima della domanda.",
+    message: "Mettiamoci alla prova: quanto mi conosci?",
     quiz: {
-      question: "✏️ Scrivi qui la domanda del quiz.",
-      options: ["✏️ Opzione A", "✏️ Opzione B", "✏️ Opzione C", "✏️ Opzione D"],
+      question: "Qual è il mio piatto preferito?",
+      options: ["Pizza", "Lasagne", "Sushi", "Carbonara"],
       correctIndex: 0,
       points: 10,
     },
   },
-  { day: 4,  title: "Giorno 4",  type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 4.", image: null },
+  {
+    day: 4, title: "Giorno 4", type: "memory",
+    message: "Una delle cose che amo di più di te è come ridi per le tue stesse battute. Non cambiare mai.",
+    image: null,
+  },
   { day: 5,  title: "Giorno 5",  type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 5.", image: null },
   { day: 6,  title: "Giorno 6",  type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 6.", image: null },
   {
