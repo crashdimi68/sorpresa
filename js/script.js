@@ -20,7 +20,7 @@
     document.getElementById("testBanner").hidden = false;
   }
 
-  // ---------- Stato caselle apert ----------
+  // ---------- Stato caselle aperte ----------
   const STORAGE_KEY = "xmasOpenedDays";
   function getOpenedDays() {
     try {
@@ -33,6 +33,20 @@
     localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(set)));
   }
   const openedDays = getOpenedDays();
+
+  // ---------- Stato risposte quiz ----------
+  const QUIZ_STORAGE_KEY = "xmasQuizState";
+  function getQuizState() {
+    try {
+      return JSON.parse(localStorage.getItem(QUIZ_STORAGE_KEY)) || {};
+    } catch (e) {
+      return {};
+    }
+  }
+  function saveQuizState(state) {
+    localStorage.setItem(QUIZ_STORAGE_KEY, JSON.stringify(state));
+  }
+  const quizState = getQuizState();
 
   // ---------- Logica sblocco date ----------
   const now = new Date();
@@ -81,23 +95,118 @@
     }
   })();
 
+  // ---------- Punteggio quiz ----------
+  const quizDays = DAYS.filter((d) => d.type === "quiz");
+  const maxScore = quizDays.reduce((sum, d) => sum + d.quiz.points, 0);
+
+  function currentScore() {
+    let score = 0;
+    for (const d of quizDays) {
+      const risposta = quizState[d.day];
+      if (risposta && risposta.correct) score += d.quiz.points;
+    }
+    return score;
+  }
+
+  const scoreFill = document.getElementById("scoreFill");
+  const scoreText = document.getElementById("scoreText");
+  function updateScoreBar() {
+    const score = currentScore();
+    const pct = maxScore > 0 ? Math.round((score / maxScore) * 100) : 0;
+    scoreFill.style.width = pct + "%";
+    scoreText.textContent = `${score} / ${maxScore} punti`;
+  }
+  if (maxScore === 0) {
+    document.getElementById("scoreSection").hidden = true;
+  }
+
   // ---------- Modale ----------
   const overlay = document.getElementById("overlay");
   const modalDay = document.getElementById("modalDay");
   const modalTitle = document.getElementById("modalTitle");
-  const modalMessage = document.getElementById("modalMessage");
-  const modalImage = document.getElementById("modalImage");
+  const modalBody = document.getElementById("modalBody");
 
-  function apriModale(data) {
+  function svuotaModalBody() {
+    modalBody.innerHTML = "";
+  }
+
+  function renderRicordo(data) {
+    if (data.image) {
+      const img = document.createElement("img");
+      img.className = "modal-image";
+      img.src = data.image;
+      img.alt = data.title;
+      modalBody.appendChild(img);
+    }
+    const p = document.createElement("p");
+    p.className = "modal-message";
+    p.textContent = data.message;
+    modalBody.appendChild(p);
+  }
+
+  function renderQuiz(data, onAnswered) {
+    if (data.message) {
+      const intro = document.createElement("p");
+      intro.className = "modal-message";
+      intro.textContent = data.message;
+      modalBody.appendChild(intro);
+    }
+    const domanda = document.createElement("p");
+    domanda.className = "quiz-question";
+    domanda.textContent = data.quiz.question;
+    modalBody.appendChild(domanda);
+
+    const lista = document.createElement("div");
+    lista.className = "quiz-options";
+
+    const risposta = quizState[data.day];
+    const giaRisposto = !!risposta;
+
+    data.quiz.options.forEach((testoOpzione, i) => {
+      const opt = document.createElement("button");
+      opt.type = "button";
+      opt.className = "quiz-option";
+      opt.textContent = testoOpzione;
+
+      if (giaRisposto) {
+        opt.disabled = true;
+        if (i === data.quiz.correctIndex) opt.classList.add("correct");
+        if (i === risposta.chosen && i !== data.quiz.correctIndex) opt.classList.add("wrong");
+      } else {
+        opt.addEventListener("click", () => {
+          const correct = i === data.quiz.correctIndex;
+          quizState[data.day] = { chosen: i, correct };
+          saveQuizState(quizState);
+          Array.from(lista.children).forEach((el, j) => {
+            el.disabled = true;
+            if (j === data.quiz.correctIndex) el.classList.add("correct");
+            if (j === i && !correct) el.classList.add("wrong");
+          });
+          updateScoreBar();
+          if (onAnswered) onAnswered(correct);
+        });
+      }
+      lista.appendChild(opt);
+    });
+
+    modalBody.appendChild(lista);
+
+    if (giaRisposto) {
+      const esito = document.createElement("p");
+      esito.className = "quiz-esito";
+      esito.textContent = risposta.correct ? "✓ Risposta corretta!" : "✗ Risposta sbagliata.";
+      modalBody.appendChild(esito);
+    }
+  }
+
+  function apriModale(data, onAnswered) {
     modalDay.textContent = `Giorno ${data.day}`;
     modalTitle.textContent = data.title;
-    modalMessage.textContent = data.message;
-    if (data.image) {
-      modalImage.src = data.image;
-      modalImage.alt = data.title;
-      modalImage.hidden = false;
+    svuotaModalBody();
+    if (data.type === "quiz") {
+      renderQuiz(data, onAnswered);
     } else {
-      modalImage.hidden = true;
+      renderRicordo(data);
     }
     overlay.hidden = false;
   }
@@ -114,15 +223,28 @@
 
   // ---------- Render decorazioni ----------
   const ornamentsContainer = document.getElementById("ornaments");
+  const COLORI = ["color-rosso", "color-celeste", "color-viola"];
 
   DAYS.forEach((data, index) => {
     const pos = POSITIONS[index];
     const btn = document.createElement("button");
-    btn.className = "ornament";
+    btn.className = "ornament " + COLORI[data.day % COLORI.length];
     btn.style.left = pos.x + "%";
     btn.style.top = pos.y + "%";
+    btn.style.setProperty("--sparkle-delay", (Math.random() * 5).toFixed(2) + "s");
     btn.setAttribute("aria-label", `Giorno ${data.day}`);
-    btn.textContent = data.day;
+
+    const numero = document.createElement("span");
+    numero.className = "ornament-number";
+    numero.textContent = data.day;
+    btn.appendChild(numero);
+
+    let badge = null;
+    if (data.type === "quiz") {
+      badge = document.createElement("span");
+      badge.className = "ornament-badge";
+      btn.appendChild(badge);
+    }
 
     function refreshClass() {
       const unlocked = isUnlocked(data.day);
@@ -134,6 +256,17 @@
         btn.classList.add("unlocked");
       } else {
         btn.classList.add("locked");
+      }
+      if (badge) {
+        const risposta = quizState[data.day];
+        badge.classList.remove("badge-correct", "badge-wrong", "badge-pending");
+        if (risposta) {
+          badge.textContent = risposta.correct ? "✓" : "✗";
+          badge.classList.add(risposta.correct ? "badge-correct" : "badge-wrong");
+        } else {
+          badge.textContent = "?";
+          badge.classList.add("badge-pending");
+        }
       }
     }
     refreshClass();
@@ -153,9 +286,11 @@
         btn.classList.add("just-opened");
         setTimeout(() => btn.classList.remove("just-opened"), 500);
       }
-      apriModale(data);
+      apriModale(data, () => refreshClass());
     });
 
     ornamentsContainer.appendChild(btn);
   });
+
+  updateScoreBar();
 })();
