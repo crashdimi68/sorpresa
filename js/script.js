@@ -144,6 +144,9 @@
     modalBody.appendChild(p);
   }
 
+  const DEFAULT_CORRECT_TEXT = "RISPOSTA ESATTA, AGGIUNGIAMO PUNTI ALLA BARRA";
+  const DEFAULT_WRONG_TEXT = "RISPOSTA ERRATA, INIZIAMO MALE...";
+
   function renderQuiz(data, onAnswered) {
     if (data.message) {
       const intro = document.createElement("p");
@@ -161,6 +164,15 @@
 
     const risposta = quizState[data.day];
     const giaRisposto = !!risposta;
+
+    function mostraEsito(correct) {
+      const esito = document.createElement("p");
+      esito.className = "quiz-esito " + (correct ? "esito-corretto" : "esito-errato");
+      esito.textContent = correct
+        ? (data.quiz.correctText || DEFAULT_CORRECT_TEXT)
+        : (data.quiz.wrongText || DEFAULT_WRONG_TEXT);
+      modalBody.appendChild(esito);
+    }
 
     data.quiz.options.forEach((testoOpzione, i) => {
       const opt = document.createElement("button");
@@ -183,6 +195,7 @@
             if (j === i && !correct) el.classList.add("wrong");
           });
           updateScoreBar();
+          mostraEsito(correct);
           if (onAnswered) onAnswered(correct);
         });
       }
@@ -192,10 +205,7 @@
     modalBody.appendChild(lista);
 
     if (giaRisposto) {
-      const esito = document.createElement("p");
-      esito.className = "quiz-esito";
-      esito.textContent = risposta.correct ? "✓ Risposta corretta!" : "✗ Risposta sbagliata.";
-      modalBody.appendChild(esito);
+      mostraEsito(risposta.correct);
     }
   }
 

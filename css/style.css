@@ -535,7 +535,19 @@ html,body{
 }
 .quiz-esito{
   margin:1rem 0 0;
+  padding:.6rem .8rem;
+  border-radius:10px;
   font-weight:700;
+  letter-spacing:.02em;
+  animation:apriModale .25s ease;
+}
+.quiz-esito.esito-corretto{
+  background:#e3f6ea;
+  color:#1f6b3e;
+}
+.quiz-esito.esito-errato{
+  background:#fdeceb;
+  color:var(--rosso);
 }
 
 @media (min-width:700px){

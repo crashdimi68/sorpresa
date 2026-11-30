@@ -73,10 +73,14 @@ const INTRO_CARDS = [
 // 2) type: "quiz"    -> una domanda a risposta multipla
 //    { day, title, type: "quiz", message (facoltativo, testo
 //      sopra la domanda), quiz: { question, options:[...],
-//      correctIndex, points } }
+//      correctIndex, points, correctText, wrongText } }
 //    "correctIndex" e' la posizione (0 = prima opzione, 1 =
 //    seconda, ecc.) della risposta giusta dentro "options".
 //    "points" sono i punti assegnati se risponde giusto.
+//    "correctText"/"wrongText" sono facoltativi: il messaggio
+//    mostrato dopo la risposta. Se li ometti viene usato quello
+//    di default ("RISPOSTA ESATTA, AGGIUNGIAMO PUNTI ALLA
+//    BARRA" / "RISPOSTA ERRATA, INIZIAMO MALE...").
 //
 // "image" e' opzionale: metti il percorso di una foto dentro
 // la cartella img/ (es. "img/day01.jpg") oppure lascia null.
@@ -87,9 +91,19 @@ const INTRO_CARDS = [
 // ------------------------------------------------------------
 const DAYS = [
   {
-    day: 1, title: "Giorno 1", type: "memory",
-    message: "Si parte! 24 giorni per arrivare a Natale insieme a te. Ogni giorno una pallina, ogni pallina un pezzetto di noi. Pronta?",
-    image: null,
+    day: 1, title: "ED ECCOCI SUBITO CON LA PRIMA DOMANDA", type: "quiz",
+    message: "Primo giorno via il dente via il dolore, oggi è 1 dicembre e per iniziare siccome è il primo giorno andrò con una domanda davvero facile:",
+    quiz: {
+      question: "Cosa ti ho chiesto la prima volta che ti ho rivolto parola ?",
+      options: [
+        "Una penna",
+        "Un Libro",
+        "Una cosa che mi era caduta sotto la tua sedia",
+        "Mezza Piotta visto che stavi vedendo i voli per le Maldive e pensavo fossi figlia boh di un qualche sceicco ?",
+      ],
+      correctIndex: 1,
+      points: 10,
+    },
   },
   {
     day: 2, title: "Giorno 2", type: "memory",
