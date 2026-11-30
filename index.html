@@ -38,6 +38,10 @@
   <p class="score-text" id="scoreText"></p>
 </section>
 
+<div class="intro-reopen-wrap">
+  <button class="intro-button" id="introReopenBtn">Intro</button>
+</div>
+
 <footer class="page-footer">
   <p>Fatto con ❄️ per <span id="nomeFooter"></span></p>
 </footer>
@@ -48,6 +52,16 @@
     <p class="modal-day" id="modalDay"></p>
     <h2 id="modalTitle"></h2>
     <div id="modalBody"></div>
+  </div>
+</div>
+
+<div class="overlay intro-overlay" id="introOverlay" hidden>
+  <div class="intro-card" id="introCard">
+    <button class="modal-close" id="introClose" aria-label="Chiudi">✕</button>
+    <button class="intro-prev" id="introPrev" aria-label="Scheda precedente">‹</button>
+    <div class="intro-content" id="introContent"></div>
+    <div class="intro-dots" id="introDots"></div>
+    <p class="intro-hint">Tocca per continuare →</p>
   </div>
 </div>
 

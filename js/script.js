@@ -293,4 +293,79 @@
   });
 
   updateScoreBar();
+
+  // ---------- Intro a flashcard ----------
+  const INTRO_SEEN_KEY = "xmasIntroSeen";
+  const introOverlay = document.getElementById("introOverlay");
+  const introCard = document.getElementById("introCard");
+  const introContent = document.getElementById("introContent");
+  const introDots = document.getElementById("introDots");
+  const introPrevBtn = document.getElementById("introPrev");
+  let introIndex = 0;
+
+  INTRO_CARDS.forEach(() => {
+    const dot = document.createElement("span");
+    introDots.appendChild(dot);
+  });
+
+  function renderIntroCard() {
+    introContent.innerHTML = "";
+    const card = INTRO_CARDS[introIndex];
+
+    const icon = document.createElement("span");
+    icon.className = "intro-icon";
+    icon.textContent = card.icon;
+    introContent.appendChild(icon);
+
+    const title = document.createElement("h2");
+    title.className = "intro-title";
+    title.textContent = card.title;
+    introContent.appendChild(title);
+
+    const text = document.createElement("p");
+    text.className = "intro-text";
+    text.textContent = card.text;
+    introContent.appendChild(text);
+
+    Array.from(introDots.children).forEach((dot, i) => {
+      dot.classList.toggle("active", i === introIndex);
+    });
+    introPrevBtn.hidden = introIndex === 0;
+  }
+
+  function apriIntro() {
+    introIndex = 0;
+    renderIntroCard();
+    introOverlay.hidden = false;
+  }
+  function chiudiIntro() {
+    introOverlay.hidden = true;
+    localStorage.setItem(INTRO_SEEN_KEY, "1");
+  }
+  function avantiIntro() {
+    if (introIndex < INTRO_CARDS.length - 1) {
+      introIndex++;
+      renderIntroCard();
+    } else {
+      chiudiIntro();
+    }
+  }
+
+  introCard.addEventListener("click", avantiIntro);
+  introPrevBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    if (introIndex > 0) {
+      introIndex--;
+      renderIntroCard();
+    }
+  });
+  document.getElementById("introClose").addEventListener("click", (e) => {
+    e.stopPropagation();
+    chiudiIntro();
+  });
+  document.getElementById("introReopenBtn").addEventListener("click", apriIntro);
+
+  if (!localStorage.getItem(INTRO_SEEN_KEY)) {
+    apriIntro();
+  }
 })();

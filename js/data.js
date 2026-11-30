@@ -8,6 +8,40 @@ const CONFIG = {
 };
 
 // ============================================================
+// SCHEDE INTRODUTTIVE (tutorial a flashcard)
+// Vengono mostrate in automatico la prima volta che si apre il
+// sito, e si possono rivedere in ogni momento col bottone
+// circolare "Intro". Modifica pure i testi.
+// ============================================================
+const INTRO_CARDS = [
+  {
+    icon: "🎄",
+    title: `Ciao ${CONFIG.partnerName}!`,
+    text: "Ho preparato qualcosa per aspettare insieme il Natale: il nostro Albero dei Ricordi.",
+  },
+  {
+    icon: "🎁",
+    title: "Come funziona",
+    text: "Ogni giorno, da qui a Natale, si sblocca una decorazione sull'albero. Tocca una pallina accesa per aprirla.",
+  },
+  {
+    icon: "💭",
+    title: "Ricordi e domande",
+    text: "Alcune palline nascondono un nostro ricordo, altre un piccolo quiz a risposta multipla su di noi.",
+  },
+  {
+    icon: "⭐",
+    title: "Il punteggio",
+    text: "Rispondendo bene ai quiz riempi la barra qui sotto l'albero. Vediamo quanto mi conosci!",
+  },
+  {
+    icon: "🔁",
+    title: "Tutto chiaro?",
+    text: 'Se vuoi rivedere queste indicazioni basta premere il bottone "Intro" sotto la barra del punteggio. Buon divertimento!',
+  },
+];
+
+// ============================================================
 // CONTENUTI DEI 24 GIORNI
 //
 // Ogni giorno puo' essere di due tipi:
@@ -57,7 +91,11 @@ const DAYS = [
     image: null,
   },
   { day: 5,  title: "Giorno 5",  type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 5.", image: null },
-  { day: 6,  title: "Giorno 6",  type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 6.", image: null },
+  {
+    day: 6, title: "Giorno 6", type: "memory",
+    message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 6 (sotto alla foto).",
+    image: "img/esempio-foto.svg", // sostituiscila con una vostra foto, es. "img/day06.jpg"
+  },
   {
     day: 7, title: "Giorno 7 - Quiz", type: "quiz",
     message: "✏️ Facoltativo: una frase prima della domanda.",
