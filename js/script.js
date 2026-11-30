@@ -327,6 +327,13 @@
     text.textContent = card.text;
     introContent.appendChild(text);
 
+    if (card.note) {
+      const note = document.createElement("p");
+      note.className = "intro-note";
+      note.textContent = card.note;
+      introContent.appendChild(note);
+    }
+
     Array.from(introDots.children).forEach((dot, i) => {
       dot.classList.toggle("active", i === introIndex);
     });

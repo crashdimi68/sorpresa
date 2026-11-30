@@ -16,28 +16,49 @@ const CONFIG = {
 const INTRO_CARDS = [
   {
     icon: "🎄",
-    title: `Ciao ${CONFIG.partnerName}!`,
-    text: "Ho preparato qualcosa per aspettare insieme il Natale: il nostro Albero dei Ricordi.",
+    title: "메리 크리스마스 !!",
+    text: "Beeeeenvenutaaaa amoremio!! Ho preparato questa sorpresina per aspettare insieme il Natale. (Spero di aver scritto bene il titolo sopra :D)",
+  },
+  {
+    icon: "🗓️",
+    title: "Cosa è questa cosa ?!",
+    text: "So che ti starai chiedendo cosa sia tutto questo (non è vero ma stai al gioco daaaai). Ti presento: il Calendario dell'Avvento di Viky, o forse dovrei dire IL CALENDARIO DELL'AVVIKY !!",
+    note: "(ma come il calendario dell'avviky)",
+  },
+  {
+    icon: "🧩",
+    title: "Come funziona ?",
+    text: "Ok nomi discutibili a parte (anche se è bellissimo sto ridendo come un coglione da solo) ti spiego come funziona. Invece di fare il solito calendario con le caselle ho pensato di farlo più a modo mio, quindi le caselle saranno le palline dell'alberoooooo. Se Dio (e Claude) vuole, ogni giorno dovresti essere in grado di aprire una sola pallina, quella del giorno giusto (spero, prossimo ingegnere informatico btw :D)",
+  },
+  {
+    icon: "🤫",
+    title: "Niente spoiler (quasi) !!!",
+    text: "Non ti dirò cosa ci sarà nelle caselle, però un piccolo spoiler devo fartelo... ci sono delle caselle (o palline) SPECIALI :)))",
+  },
+  {
+    icon: "🏆",
+    title: 'Definiamo "SPECIALI"',
+    text: 'Come ben sai non sono per nulla una persona competitiva, ma per niente al mondo. Proprio per questo ho deciso che dentro alcune palline random ci saranno delle domande. Ah e per inciso: dal momento che io sono il creatore di questo giochino nessuno mi vieta di fare domande che possano andare dal "Quando ci siamo messi insieme" al "In che anno è stato scritto Le Naturales Quaestiones di Seneca" :D\nperò io fossi in te mi impegnerei parecchio nelle risposte...',
+  },
+  {
+    icon: "📊",
+    title: "La fucking temibile BARRA",
+    text: 'Mi immagino la tua faccia a punto interrogativo leggendo il titolo, quindi ecco a te la risposta alla domanda: Che cos\'è sta BARRA ?\nBene, sotto l\'albero troverai una barra del punteggio, che ovviamente aumenterà in funzione delle risposte corrette che darai. Le risposte non potranno esser cambiate, una volta confermate sono irreversibili.',
   },
   {
     icon: "🎁",
-    title: "Come funziona",
-    text: "Ogni giorno, da qui a Natale, si sblocca una decorazione sull'albero. Tocca una pallina accesa per aprirla.",
+    title: "Si ok ma tutto qui ?",
+    text: "Ah amoremiograndeamorechemicredi, mi sono scordato forse di dirti un particolare. Questa barra diventerà forse il tuo peggior nemico di questo mese di Dicembre, perché da lei dipenderà il tuo regalo di Natale :D :D :D <3 <3 <3",
   },
   {
-    icon: "💭",
-    title: "Ricordi e domande",
-    text: "Alcune palline nascondono un nostro ricordo, altre un piccolo quiz a risposta multipla su di noi.",
+    icon: "🙈",
+    title: "Riflessioni",
+    text: "Forse penserai che sono un po' sadico, e che dare Claude premium in mano a me è un po' come dare un fucile carico in mano ad uno scimpanzè. Hai assolutamente ragione!",
   },
   {
-    icon: "⭐",
-    title: "Il punteggio",
-    text: "Rispondendo bene ai quiz riempi la barra qui sotto l'albero. Vediamo quanto mi conosci!",
-  },
-  {
-    icon: "🔁",
-    title: "Tutto chiaro?",
-    text: 'Se vuoi rivedere queste indicazioni basta premere il bottone "Intro" sotto la barra del punteggio. Buon divertimento!',
+    icon: "❤️",
+    title: "TI AMO",
+    text: "Divertiti patata!!!!! Puoi rivedere questo tutorial tutte le volte che vorrai basta cliccare sul tasto INTRO sotto alla tua amica barra. PS: Ti amo tantooooo",
   },
 ];
 
