@@ -108,7 +108,7 @@ const DAYS = [
   {
     day: 2, title: "Giorno 2", type: "memory",
     message: "Ricordi la prima volta che ci siamo visti? Io sì, perfettamente. Da lì è iniziato tutto questo.",
-    image: null,
+    image: "img/day02.jpg",
   },
   {
     day: 3, title: "Giorno 3 - Quiz", type: "quiz",
