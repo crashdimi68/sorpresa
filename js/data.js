@@ -70,9 +70,11 @@ const INTRO_CARDS = [
 // 1) type: "memory"  -> un ricordo/messaggio (come prima)
 //    { day, title, type: "memory", message, image }
 //
-// 2) type: "quiz"    -> una domanda a risposta multipla
+// 2) type: "quiz"    -> una domanda a risposta multipla, con
+//    anche foto + ricordo se vuoi una casella "ibrida"
 //    { day, title, type: "quiz", message (facoltativo, testo
-//      sopra la domanda), quiz: { question, options:[...],
+//      sopra la domanda), image (facoltativo, come sopra),
+//      quiz: { question, options:[...],
 //      correctIndex, points, correctText, wrongText } }
 //    "correctIndex" e' la posizione (0 = prima opzione, 1 =
 //    seconda, ecc.) della risposta giusta dentro "options".
@@ -112,11 +114,17 @@ const DAYS = [
   },
   {
     day: 3, title: "Giorno 3 - Quiz", type: "quiz",
-    message: "Mettiamoci alla prova: quanto mi conosci?",
+    message: "Oggi pallina ibrida, ricordo + quiz !!! Questa foto risale al lontano 29 febbraio 2024 in quel di Trastevere alle 23:52 e ci porta direttamente alla domanda del giorno :)",
+    image: "img/day03.jpg",
     quiz: {
-      question: "Qual è il mio piatto preferito?",
-      options: ["Pizza", "Lasagne", "Sushi", "Carbonara"],
-      correctIndex: 0,
+      question: "Da lì a poco cosa sarebbe successo:",
+      options: [
+        "Niente di eclatante e degno di nota",
+        "Tommaso si sarebbe dichiarato a Giulia",
+        "Samu avrebbe fatto a botte con un bangladino perché a detta sua lo guardava male",
+        "Viky Spolliciate",
+      ],
+      correctIndex: 3,
       points: 10,
     },
   },

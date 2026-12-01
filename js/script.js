@@ -148,6 +148,13 @@
   const DEFAULT_WRONG_TEXT = "RISPOSTA ERRATA, INIZIAMO MALE...";
 
   function renderQuiz(data, onAnswered) {
+    if (data.image) {
+      const img = document.createElement("img");
+      img.className = "modal-image";
+      img.src = data.image;
+      img.alt = data.title;
+      modalBody.appendChild(img);
+    }
     if (data.message) {
       const intro = document.createElement("p");
       intro.className = "modal-message";
