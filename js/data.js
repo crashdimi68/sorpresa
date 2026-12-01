@@ -3,7 +3,7 @@
 // ============================================================
 const CONFIG = {
   partnerName: "Amore", // il nome della tua ragazza
-  titolo: "Il nostro Albero dei Ricordi",
+  titolo: "Il Calendario dell'Avviky",
   sottotitolo: "Apri una decorazione al giorno fino a Natale",
 };
 

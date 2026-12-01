@@ -316,6 +316,7 @@ html,body{
   display:flex;
   justify-content:center;
   margin:1.4rem auto 0;
+  padding-bottom:2.4rem;
 }
 .intro-button{
   width:76px;
@@ -408,16 +409,6 @@ html,body{
   margin:0;
   font-size:.8rem;
   color:rgba(44,36,32,.55);
-}
-
-/* ---------- Footer ---------- */
-.page-footer{
-  position:relative;
-  z-index:2;
-  text-align:center;
-  padding:1.6rem 1rem 2.4rem;
-  color:rgba(255,255,255,.55);
-  font-size:.8rem;
 }
 
 /* ---------- Modale ---------- */

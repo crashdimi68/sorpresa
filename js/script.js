@@ -4,7 +4,6 @@
   // ---------- Testi iniziali ----------
   document.getElementById("titolo").textContent = CONFIG.titolo;
   document.getElementById("sottotitolo").textContent = CONFIG.sottotitolo;
-  document.getElementById("nomeFooter").textContent = CONFIG.partnerName;
 
   // ---------- Modalita' test (?test=1 nell'URL) ----------
   const params = new URLSearchParams(window.location.search);
