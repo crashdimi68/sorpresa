@@ -107,7 +107,7 @@ const DAYS = [
   },
   {
     day: 2, title: "Giorno 2", type: "memory",
-    message: "Ricordi la prima volta che ci siamo visti? Io sì, perfettamente. Da lì è iniziato tutto questo.",
+    message: "Tranquilla tranquilla, niente domanda. Oggi pallina ricordo!!!! Ti ricordi questa foto?? Da quanto è che non la vedevi ? Ci tenevo a darti qualche dato su questa foto: è stata scattata il 30 gennaio 2024, più precisamente alle 17:17 e ricordo ancora benissimo il sorriso di Rita quando ci ha chiesto di farci una foto. Da questa foto sono passati esattamente 1037 giorni = 24 888 ore = 1 493 280 ore = 89 596 800 minuti = 5 375 808 000 secondi... più di 5 miliardi di secondi fa !!!!",
     image: "img/day02.jpg",
   },
   {
