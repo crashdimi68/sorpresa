@@ -129,8 +129,8 @@ const DAYS = [
     },
   },
   {
-    day: 4, title: "Giorno 4", type: "memory",
-    message: "Una delle cose che amo di più di te è come ridi per le tue stesse battute. Non cambiare mai.",
+    day: 4, title: "Pallina curiosità", type: "memory",
+    message: "Oggi pallina soft, ti racconto una pillola di curiosità sul mio Natale. Da bambino mi divertivo troppo a fare il presepe, ma oltre a quello che facevamo a casa immenso ne facevo sempre uno mio che volevo tenere praticamente tutto l'anno. Questa fissa mi è presa con un calendario dell'avvento dei Playmobil, dove ogni casella era un pezzo del presepe. Quindi amore preparati perché un domani nella nostra futura casa, qualora volessi fare il presepe, andrò a comprare apposta dei Playmobil per farlo ibrido :D",
     image: null,
   },
   { day: 5,  title: "Giorno 5",  type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 5.", image: null },
