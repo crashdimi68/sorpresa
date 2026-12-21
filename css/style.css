@@ -251,6 +251,7 @@ html,body{
   font-weight:700;
   border:1px solid rgba(255,255,255,.5);
 }
+.ornament-badge[hidden]{ display:none; }
 .badge-pending{ background:var(--oro); color:var(--verde-scuro); }
 .badge-correct{ background:#2e9e5b; color:#fff; }
 .badge-wrong{ background:var(--rosso); color:#fff; }

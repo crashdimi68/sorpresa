@@ -277,9 +277,11 @@
         const risposta = quizState[data.day];
         badge.classList.remove("badge-correct", "badge-wrong", "badge-pending");
         if (risposta) {
+          badge.hidden = false;
           badge.textContent = risposta.correct ? "✓" : "✗";
           badge.classList.add(risposta.correct ? "badge-correct" : "badge-wrong");
         } else {
+          badge.hidden = true;
           badge.textContent = "";
         }
       }
