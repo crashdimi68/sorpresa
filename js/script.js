@@ -280,8 +280,7 @@
           badge.textContent = risposta.correct ? "✓" : "✗";
           badge.classList.add(risposta.correct ? "badge-correct" : "badge-wrong");
         } else {
-          badge.textContent = "?";
-          badge.classList.add("badge-pending");
+          badge.textContent = "";
         }
       }
     }
