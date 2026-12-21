@@ -153,7 +153,11 @@ const DAYS = [
     message: "Questa pallina serve a me per farmi un'idea sulla tua idea di regalo, considerando che cambierà in base al tuo punteggio (eh sì amore mio, poi alla fine ti spiegherò come eheheh).\nSecondo te cosa potresti ricevere a seconda della tua performance ??",
     image: null,
   },
-  { day: 8,  title: "Giorno 8",  type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 8.", image: null },
+  {
+    day: 8, title: "Pallina nostalgica ✋", type: "memory",
+    message: "Amore ma vogliamo parlare di come stai bene in una 500 d'epoca ? sembri una vera squadrista pronta a fare le ronde. Vecchia nostalgicona che sei eheheh",
+    image: "img/day08.jpg",
+  },
   { day: 9,  title: "Giorno 9",  type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 9.", image: null },
   { day: 10, title: "Giorno 10", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 10.", image: null },
   {
