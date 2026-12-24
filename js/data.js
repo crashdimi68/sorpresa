@@ -219,7 +219,6 @@ const DAYS = [
   {
     day: 16, title: "Quiz btssssssssssssssssssssssssssssssssssssssss", type: "quiz",
     message: "allora, chiederti chi sia il mio bias è inutile (jiminchia lover here), quindi ti chiederò:",
-    image: "img/day16.jpg",
     quiz: {
       question: "CHI E' IL MIO SECONDO PREFE",
       options: ["SUCA", "JOHN PENE", "TORBELLA", "O SUCCHIA", "V PER VENDETTA", "LEMON"],
@@ -230,7 +229,7 @@ const DAYS = [
   {
     day: 17, title: "Pallina forza Lazio grande Lazio daje Lazio roma merdaaaaaaaaaaaa", type: "memory",
     message: "la tua prima partita allo stadioooooo.\n27 ottobre 2024, Lazio-Genoa 3-0: goal della sedia a.k.a. ER TIGRE Noslin, goal Pedrito e goal Vecino\nForza Lazio sempre amore ricordatelo",
-    image: null,
+    image: "img/day17.jpg",
   },
   {
     day: 18, title: "Pallina quiz Chloeeeeeeee", type: "quiz",
