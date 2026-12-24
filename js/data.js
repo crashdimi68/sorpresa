@@ -163,7 +163,22 @@ const DAYS = [
     message: "Dalla tua faccia immagino avessi capito che il mio focus principale non era la carne... ovviamente perché è haram, non per altro eh",
     image: "img/day09.jpg",
   },
-  { day: 10, title: "Giorno 10", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 10.", image: null },
+  {
+    day: 10, title: "Quiz tatuaggioso pazzerello", type: "quiz",
+    message: "Eccoci qui al nuovo quizzzzzzzzz: premettendo che il tuo tatuaggio sia bellissimo,",
+    image: "img/day10.jpg",
+    quiz: {
+      question: "Cosa ti saresti dovuta tatuare in realtà???",
+      options: [
+        "HASTA LA MUERTE, con una pistola ed un coltello intrecciati",
+        "FAMILIA, con una donna chicana",
+        "LOYALTY, nce sta spazio pe l'infami ammerde",
+        "MI HANNO BUTTATA NEI LUPI E NE SONO USCITA CAPOBRANCO, AUUUUUUUU",
+      ],
+      correctIndex: 3,
+      points: 10,
+    },
+  },
   {
     day: 11, title: "Giorno 11 - Quiz", type: "quiz",
     message: "✏️ Facoltativo: una frase prima della domanda.",
