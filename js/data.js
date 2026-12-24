@@ -158,7 +158,11 @@ const DAYS = [
     message: "Amore ma vogliamo parlare di come stai bene in una 500 d'epoca ? sembri una vera squadrista pronta a fare le ronde. Vecchia nostalgicona che sei eheheh",
     image: "img/day08.jpg",
   },
-  { day: 9,  title: "Giorno 9",  type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 9.", image: null },
+  {
+    day: 9, title: "Pallina habibi", type: "memory",
+    message: "Dalla tua faccia immagino avessi capito che il mio focus principale non era la carne... ovviamente perché è haram, non per altro eh",
+    image: "img/day09.jpg",
+  },
   { day: 10, title: "Giorno 10", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 10.", image: null },
   {
     day: 11, title: "Giorno 11 - Quiz", type: "quiz",
