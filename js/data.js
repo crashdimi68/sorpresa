@@ -196,7 +196,11 @@ const DAYS = [
     caption: "Narcolessia, olio su tela. 5 gennaio 2026, Roma",
     message: null,
   },
-  { day: 13, title: "Giorno 13", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 13.", image: null },
+  {
+    day: 13, title: "Pallina bananosissima", type: "memory",
+    message: "abbastanza autoesplicativa, stavo cercando foto nostre e ho riesumato questa. Meritava",
+    image: "img/day13.jpg",
+  },
   { day: 14, title: "Giorno 14", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 14.", image: null },
   {
     day: 15, title: "Giorno 15 - Quiz", type: "quiz",
