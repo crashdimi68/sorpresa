@@ -216,9 +216,32 @@ const DAYS = [
     message: "questa è la prima rosa che ti ho regalatooooo, guarda come eri in imbarazzo ihihi :)))))",
     image: "img/day15.jpg",
   },
-  { day: 16, title: "Giorno 16", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 16.", image: null },
-  { day: 17, title: "Giorno 17", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 17.", image: null },
-  { day: 18, title: "Giorno 18", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 18.", image: null },
+  {
+    day: 16, title: "Quiz btssssssssssssssssssssssssssssssssssssssss", type: "quiz",
+    message: "allora, chiederti chi sia il mio bias è inutile (jiminchia lover here), quindi ti chiederò:",
+    image: "img/day16.jpg",
+    quiz: {
+      question: "CHI E' IL MIO SECONDO PREFE",
+      options: ["SUCA", "JOHN PENE", "TORBELLA", "O SUCCHIA", "V PER VENDETTA", "LEMON"],
+      correctIndex: 1,
+      points: 10,
+    },
+  },
+  {
+    day: 17, title: "Pallina forza Lazio grande Lazio daje Lazio roma merdaaaaaaaaaaaa", type: "memory",
+    message: "la tua prima partita allo stadioooooo.\n27 ottobre 2024, Lazio-Genoa 3-0: goal della sedia a.k.a. ER TIGRE Noslin, goal Pedrito e goal Vecino\nForza Lazio sempre amore ricordatelo",
+    image: null,
+  },
+  {
+    day: 18, title: "Pallina quiz Chloeeeeeeee", type: "quiz",
+    message: null,
+    quiz: {
+      question: "Qual è il soprannome con cui reddito chiama Chloe ?",
+      options: ["CANE", "PUTTANA", "PATRIZIA", "DUCE", "ADRIANA"],
+      correctIndex: 4,
+      points: 10,
+    },
+  },
   {
     day: 19, title: "Giorno 19 - Quiz", type: "quiz",
     message: "✏️ Facoltativo: una frase prima della domanda.",
