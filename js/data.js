@@ -242,14 +242,9 @@ const DAYS = [
     },
   },
   {
-    day: 19, title: "Giorno 19 - Quiz", type: "quiz",
-    message: "✏️ Facoltativo: una frase prima della domanda.",
-    quiz: {
-      question: "✏️ Scrivi qui la domanda del quiz.",
-      options: ["✏️ Opzione A", "✏️ Opzione B", "✏️ Opzione C", "✏️ Opzione D"],
-      correctIndex: 0,
-      points: 10,
-    },
+    day: 19, title: "Pallina cibooooooo", type: "memory",
+    message: "comincio a pensare (anzi sono abbastanza sicuro) che ami più il cibo di me. Questa è la tua faccia mentre aspettavi finissi di fare le foto per mangiare le zoccolette cacio e pepe.\nPS: sei bellissimaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    image: "img/day19.jpg",
   },
   { day: 20, title: "Giorno 20", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 20.", image: null },
   { day: 21, title: "Giorno 21", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 21.", image: null },
