@@ -180,16 +180,22 @@ const DAYS = [
     },
   },
   {
-    day: 11, title: "Giorno 11 - Quiz", type: "quiz",
-    message: "✏️ Facoltativo: una frase prima della domanda.",
+    day: 11, title: "Another fucking quizzzzz 🎵🎵🎵", type: "quiz",
+    message: "Amore, questa è una domanda a trabocchetto ehehe, ALLOOOOOOORA:",
     quiz: {
-      question: "✏️ Scrivi qui la domanda del quiz.",
-      options: ["✏️ Opzione A", "✏️ Opzione B", "✏️ Opzione C", "✏️ Opzione D"],
-      correctIndex: 0,
+      question: "Quali di questi cantanti <strong><u>NON</u></strong> abbiamo mai sentito dal vivo?",
+      options: ["Diss Gacha", "Franco126", "FCKYOURCLIQUE", "Giorgio Poi", "Ketama126", "Fulminacci"],
+      correctIndex: 4,
       points: 10,
     },
   },
-  { day: 12, title: "Giorno 12", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 12.", image: null },
+  {
+    day: 12, title: "Pallina opera d'arte", type: "memory",
+    image: "img/day12.jpg",
+    frame: true,
+    caption: "Narcolessia, olio su tela. 5 gennaio 2026, Roma",
+    message: null,
+  },
   { day: 13, title: "Giorno 13", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 13.", image: null },
   { day: 14, title: "Giorno 14", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 14.", image: null },
   {

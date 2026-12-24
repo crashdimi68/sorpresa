@@ -132,15 +132,23 @@
   function renderRicordo(data) {
     if (data.image) {
       const img = document.createElement("img");
-      img.className = "modal-image";
+      img.className = data.frame ? "modal-image modal-image-framed" : "modal-image";
       img.src = data.image;
       img.alt = data.title;
       modalBody.appendChild(img);
     }
-    const p = document.createElement("p");
-    p.className = "modal-message";
-    p.textContent = data.message;
-    modalBody.appendChild(p);
+    if (data.caption) {
+      const cap = document.createElement("p");
+      cap.className = "modal-caption";
+      cap.textContent = data.caption;
+      modalBody.appendChild(cap);
+    }
+    if (data.message) {
+      const p = document.createElement("p");
+      p.className = "modal-message";
+      p.textContent = data.message;
+      modalBody.appendChild(p);
+    }
   }
 
   const DEFAULT_CORRECT_TEXT = "RISPOSTA ESATTA, AGGIUNGIAMO PUNTI ALLA BARRA";
@@ -162,7 +170,7 @@
     }
     const domanda = document.createElement("p");
     domanda.className = "quiz-question";
-    domanda.textContent = data.quiz.question;
+    domanda.innerHTML = data.quiz.question;
     modalBody.appendChild(domanda);
 
     const lista = document.createElement("div");

@@ -486,6 +486,22 @@ html,body{
   margin:0 0 1rem;
   white-space:pre-wrap;
 }
+.modal-image-framed{
+  border:10px solid #c9a24b;
+  border-image: linear-gradient(135deg, #e8cf8a, #a9782f, #e8cf8a) 1;
+  box-shadow: 0 6px 18px rgba(0,0,0,.4), inset 0 0 0 2px rgba(0,0,0,.25);
+  border-radius:4px;
+  padding:4px;
+  background:#1b1208;
+}
+.modal-caption{
+  font-style:italic;
+  font-size:.85rem;
+  text-align:center;
+  color:var(--testo-muted, #9aa5a1);
+  margin:0 0 1rem;
+  letter-spacing:.02em;
+}
 .quiz-question{
   font-size:1.1rem;
   font-weight:700;
