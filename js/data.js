@@ -271,7 +271,11 @@ const DAYS = [
     message: "Volevo mettere questa fotina nell'alberello perché è una foto che non vedevo da tanto. Data 24 marzo 2025, ci avviciniamo verso i 2 anni d'età di questa foto però è sempre super attuale. Come tu dici di esser fiera di me anche io sono super fiero di te, qualunque cosa tu faccia io starò sempre dalla tua parte in prima linea. Sei tanto speciale patata 💜💜💜💜💜💜",
     image: "img/day23.jpg",
   },
-  { day: 24, title: "Vigilia di Natale 🎄", type: "memory", message: "✏️ Scrivi qui il messaggio speciale per la Vigilia.", image: null },
+  {
+    day: 24, title: "Pallina finale definitiva lieto fine gran finale bellissimo 100000/10", type: "memory",
+    message: "ESCHIUSMI, COME POTEVO NON FINIRE CON QUESTA PALLINAAAA:\nil nostro primo bacio, dove tutto è iniziato, giorno 28 giugno 2024. OGGI ESATTAMENTE 2 ANNI E 6 MESI FA. TANTI AUGURI PATATA MIA, TI AMO TANTO TANTO TANTO TANTO\n\nbuon nataleeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee 💜💜💜💜💜💜💜💜💜💜",
+    image: "img/day24.jpg",
+  },
 ];
 
 // ============================================================
