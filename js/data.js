@@ -267,14 +267,9 @@ const DAYS = [
     image: "img/day22.jpg",
   },
   {
-    day: 23, title: "Giorno 23 - Quiz", type: "quiz",
-    message: "✏️ Facoltativo: una frase prima della domanda.",
-    quiz: {
-      question: "✏️ Scrivi qui la domanda del quiz.",
-      options: ["✏️ Opzione A", "✏️ Opzione B", "✏️ Opzione C", "✏️ Opzione D"],
-      correctIndex: 0,
-      points: 10,
-    },
+    day: 23, title: "Pallina speciale caffè letterario", type: "memory",
+    message: "Volevo mettere questa fotina nell'alberello perché è una foto che non vedevo da tanto. Data 24 marzo 2025, ci avviciniamo verso i 2 anni d'età di questa foto però è sempre super attuale. Come tu dici di esser fiera di me anche io sono super fiero di te, qualunque cosa tu faccia io starò sempre dalla tua parte in prima linea. Sei tanto speciale patata 💜💜💜💜💜💜",
+    image: "img/day23.jpg",
   },
   { day: 24, title: "Vigilia di Natale 🎄", type: "memory", message: "✏️ Scrivi qui il messaggio speciale per la Vigilia.", image: null },
 ];
