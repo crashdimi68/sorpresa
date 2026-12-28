@@ -261,7 +261,11 @@ const DAYS = [
     message: "e perché in questo momento la tua faccia è così ?\nPS: la risposta giusta era hxh ma in realtà andava bene qualunque cosa visto che è la mia triade a pari merito, volevo solo vedere la tua reazione ad una domanda troll :)",
     image: "img/day21.jpg",
   },
-  { day: 22, title: "Giorno 22", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 22.", image: null },
+  {
+    day: 22, title: "Pallina Viky malaticcia", type: "memory",
+    message: "questa pallina amoremiograndissimopatatoso è per ricordarti che io sono seeeeempre qui con te, anche quando hai la super mega lebbra e potresti attaccarmi un virus non ancora ben identificato. Se serve una infermierina io sono sempre qui per te <3<3<3 :)))))",
+    image: "img/day22.jpg",
+  },
   {
     day: 23, title: "Giorno 23 - Quiz", type: "quiz",
     message: "✏️ Facoltativo: una frase prima della domanda.",
