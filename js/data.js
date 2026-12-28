@@ -246,8 +246,21 @@ const DAYS = [
     message: "comincio a pensare (anzi sono abbastanza sicuro) che ami più il cibo di me. Questa è la tua faccia mentre aspettavi finissi di fare le foto per mangiare le zoccolette cacio e pepe.\nPS: sei bellissimaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
     image: "img/day19.jpg",
   },
-  { day: 20, title: "Giorno 20", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 20.", image: null },
-  { day: 21, title: "Giorno 21", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 21.", image: null },
+  {
+    day: 20, title: "Another quiz, stavolta quiz arigatogozaimasu", type: "quiz",
+    message: "stiamo arrivando alla fine, quindi ora è giunto il momento di metterti in difficoltà eheheheheh",
+    quiz: {
+      question: "QUAL E' IL MIO SUPER ANIME PREFERITO IN ASSOLUTO",
+      options: ["Your lie in April", "HxH", "La città incantata", "Quella volta in cui mi sono reincarnato in un salary man di un'altra dimensione dopo che il mio miglior amico mi ha sparato per sbaglio"],
+      correctIndex: 3,
+      points: 10,
+    },
+  },
+  {
+    day: 21, title: "Pallina Viky tilt", type: "memory",
+    message: "e perché in questo momento la tua faccia è così ?\nPS: la risposta giusta era hxh ma in realtà andava bene qualunque cosa visto che è la mia triade a pari merito, volevo solo vedere la tua reazione ad una domanda troll :)",
+    image: "img/day21.jpg",
+  },
   { day: 22, title: "Giorno 22", type: "memory", message: "✏️ Scrivi qui il ricordo o il messaggio per il giorno 22.", image: null },
   {
     day: 23, title: "Giorno 23 - Quiz", type: "quiz",
